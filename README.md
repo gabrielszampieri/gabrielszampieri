@@ -6,7 +6,7 @@
 Me chamo Gabriel Santos Zampieri, tenho 20 anos e sou natural de São Joaquim da Barra. Concluí o ensino médio integrado em Desenvolvimento de Sistemas e o ensino técnico em Informática na escola Etec Pedro Badran. Atualmente, faço Ciência da Computação na Unifran. Sou apaixonado por tecnologia e estou estudando para ser desenvolvedor Full Stack.
 
 ---
-*** Linguagens e Tecnologias ***
+## Linguagens e Tecnologias ##
 <img 
     align="left"
     alt="HTML"
