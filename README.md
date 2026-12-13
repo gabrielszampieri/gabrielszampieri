@@ -2,8 +2,8 @@
 
 **`Estudante de Ciência da Computação`**
 
-
-Me chamo Gabriel Santos Zampieri, tenho 20 anos e sou natural de São Joaquim da Barra. Concluí o ensino médio integrado em Desenvolvimento de Sistemas e o ensino técnico em Informática na escola Etec Pedro Badran. Atualmente, faço Ciência da Computação na Unifran. Sou apaixonado por tecnologia e estou estudando para ser desenvolvedor Full Stack.
+Sou Gabriel Santos Zampieri, de São Joaquim da Barra (SP). Curso Ciência da Computação na Unifran e tenho formação técnica em Informática pela Etec Pedro Badran.
+Meu foco é desenvolvimento **back-end com Python**. Estudo na prática: construo projetos, aprendo com os erros e busco minha primeira oportunidade na área de tecnologia.
 
 ---
 ## Linguagens e Tecnologias ##
@@ -46,15 +46,6 @@ Me chamo Gabriel Santos Zampieri, tenho 20 anos e sou natural de São Joaquim da
 />
 
 
-
-<img 
-    align="left"
-    alt="PHP"
-    title="PHP"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
-/>
 <img 
     align="left"
     alt="Python"
@@ -63,5 +54,12 @@ Me chamo Gabriel Santos Zampieri, tenho 20 anos e sou natural de São Joaquim da
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
  />
-          
+<img 
+    align="left"
+    alt="Git"
+    title="Python"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"          
+ />          
                                       
