@@ -47,7 +47,7 @@ Meu foco é desenvolvimento **back-end com Python**. Estudo na prática: constru
 
 
 <img 
-    align="left"
+    align="clear"
     alt="Python"
     title="Python"
     width="30px"
@@ -77,3 +77,4 @@ Meu foco é desenvolvimento **back-end com Python**. Estudo na prática: constru
 </div> -->
 
 ![Snake animation](https://github.com/gabrielszampieri/gabrielszampieri/blob/output/github-contribution-grid-snake.svg)
+
