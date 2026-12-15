@@ -3,11 +3,10 @@
 **`Estudante de Ciência da Computação`**
 
 Sou Gabriel Santos Zampieri, de São Joaquim da Barra (SP). Curso Ciência da Computação na Unifran e tenho formação técnica em Informática pela Etec Pedro Badran.
-Meu foco é desenvolvimento back-end com Python. Estudo na prática: construo projetos, aprendo com os erros e busco minha primeira oportunidade na área de tecnologia.
+Meu foco é desenvolvimento **back-end com Python**. Estudo na prática: construo projetos, aprendo com os erros e busco minha primeira oportunidade na área de tecnologia.
 
 ---
-
-### Linguagens e Tecnologias ###
+## Linguagens e Tecnologias ##
 <img 
     align="left"
     alt="HTML"
@@ -47,15 +46,6 @@ Meu foco é desenvolvimento back-end com Python. Estudo na prática: construo pr
 />
 
 
-
-<img 
-    align="left"
-    alt="PHP"
-    title="PHP"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
-/>
 <img 
     align="clear"
     alt="Python"
@@ -64,7 +54,14 @@ Meu foco é desenvolvimento back-end com Python. Estudo na prática: construo pr
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
  />
-          
+<img 
+    align="clear"
+    alt="Git"
+    title="Python"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"          
+ />          
                                       
 ## Contatos:
 <div>
@@ -73,4 +70,11 @@ Meu foco é desenvolvimento back-end com Python. Estudo na prática: construo pr
 <a href="https://www.linkedin.com/in/zampierisgabriel" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
 </div>
 
-![Snake animation](https://github.com/seu-usuário-aqui/seu-usuário-aqui/blob/output/github-contribution-grid-snake.svg)
+<!-- <div>
+<a href="https://github.com/gabrielszampieri">
+<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielszampieri&layout=compact&langs_count=7&theme=dracula"/>
+<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=gabrielszampieri&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+</div> -->
+
+![Snake animation](https://github.com/gabrielszampieri/gabrielszampieri/blob/output/github-contribution-grid-snake.svg)
+
