@@ -70,9 +70,10 @@ Meu foco é desenvolvimento **back-end com Python**. Estudo na prática: constru
 <a href="https://www.linkedin.com/in/zampierisgabriel" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
 </div>
 
-<div>
+<!-- <div>
 <a href="https://github.com/gabrielszampieri">
 <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielszampieri&layout=compact&langs_count=7&theme=dracula"/>
 <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=gabrielszampieri&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-</div>
+</div> -->
 
+![Snake animation](https://github.com/gabrielszampieri/gabrielszampieri/blob/output/github-contribution-grid-snake.svg)
