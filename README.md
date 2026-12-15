@@ -3,7 +3,7 @@
 **`Estudante de Ciência da Computação`**
 
 Sou Gabriel Santos Zampieri, de São Joaquim da Barra (SP). Curso Ciência da Computação na Unifran e tenho formação técnica em Informática pela Etec Pedro Badran.
-Meu foco é desenvolvimento **back-end com Python**. Estudo na prática: construo projetos, aprendo com os erros e busco minha primeira oportunidade na área de tecnologia.
+Meu foco é desenvolvimento back-end, com Python. Estudo na prática: construo projetos, aprendo com os erros e busco minha primeira oportunidade na área de tecnologia.
 
 ---
 ## Linguagens e Tecnologias ##
