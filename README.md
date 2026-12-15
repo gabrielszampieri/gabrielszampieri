@@ -58,7 +58,7 @@ Me chamo Gabriel Santos Zampieri, tenho 20 anos e sou natural de São Joaquim da
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
 />
 <img 
-    align="left"
+    align="clear"
     alt="Python"
     title="Python"
     width="30px"
@@ -67,3 +67,11 @@ Me chamo Gabriel Santos Zampieri, tenho 20 anos e sou natural de São Joaquim da
  />
           
                                       
+## Contatos:
+<div>
+<a href="https://instagram.com/_gabrielzampieri" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+<a href = "mailto:gabrielzampieri344@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+<a href="https://www.linkedin.com/in/zampierisgabriel" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
+</div>
+
+![Snake animation](https://github.com/seu-usuário-aqui/seu-usuário-aqui/blob/output/github-contribution-grid-snake.svg)
