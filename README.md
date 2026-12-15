@@ -8,7 +8,6 @@ Me chamo Gabriel Santos Zampieri, tenho 20 anos e sou natural de São Joaquim da
 ---
 
 ### Linguagens e Tecnologias ###
-<br>
 <img 
     align="left"
     alt="HTML"
